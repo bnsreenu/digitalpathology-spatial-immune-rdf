@@ -91,6 +91,7 @@ Open directly in Google Colab:
 !pip install cellpose --no-deps
 !pip install fastremap tifffile fill_voids
 ```
+You may have to install additional dependencies. 
 
 If CUDA is not detected after installation, reinstall PyTorch with CUDA support before Cellpose:
 
